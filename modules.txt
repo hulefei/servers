@@ -1,0 +1,6 @@
+GPUtil==1.4.0
+http-client==0.1.22
+psutil==5.9.8
+pycurl==7.45.3
+PyYAML==6.0.1
+six==1.16.0
